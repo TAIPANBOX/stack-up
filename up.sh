@@ -313,10 +313,13 @@ KEYRYX_TRAILRYX_KEY_PATH="$KEYRYX_DIR/trailryx.key"
 # rotation and revocation only on an admin socket under KEYRYX_DATA. Later the same day tokenfuse
 # moved to v1.27.1 (6d4ec48, read with git ls-remote), which changes only the published contract:
 # ReplayEvent.on_behalf_of carries maxItems 32 (agent-passport SPEC 5.1).
+# On 2026-12-09 tokenfuse moved to v1.28.0 (f4ca99ee, the peeled commit, read with git ls-remote; published
+# 2026-12-05) and keyryx to v0.2.1 (f4716603, read the same way; published 2026-12-02). Both are read from their
+# release notes; no setting this launcher passes changes meaning.
 pin_of() {
   case "$1" in
-    keyryx)         echo "v0.2.0 7f8898f69265aa9c33adb2e5a2a8561fd6b95f4d" ;;
-    tokenfuse)      echo "v1.27.1 6d4ec48f57bbd192b1ac32c5e6157c780b4a7893" ;;
+    keyryx)         echo "v0.2.1 f47166039c4028c638d28899e356e42a7b73570e" ;;
+    tokenfuse)      echo "v1.28.0 f4ca99eead59e2c957290f3acd209f19b7a2b5dc" ;;
     wardryx)        echo "v2.8.0 f405454403cb2d0c453c239b50b6d40d4e4f193e" ;;
     vouchryx)       echo "v0.9.0 55a42b639d329646aa62d20b7c0551ee83641ff0" ;;
     idryx)          echo "v1.4.1 5d7b11e02fc3219662613ad056772f9a9e7789b6" ;;
